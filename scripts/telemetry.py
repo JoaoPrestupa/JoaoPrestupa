@@ -32,7 +32,10 @@ def gql(token, query, variables):
     with urllib.request.urlopen(req, timeout=30) as r:
         out = json.load(r)
     if out.get("errors"):
-        raise RuntimeError(out["errors"])
+        msgs = "; ".join(e.get("message", "?") for e in out["errors"])[:900]
+        if not out.get("data") or not out["data"].get("user"):
+            raise RuntimeError(msgs)
+        print(f"::warning title=Telemetria (dados parciais)::{msgs}")
     return out["data"]
 
 
@@ -58,8 +61,14 @@ def fetch(login, token):
         reviews += c["totalPullRequestReviewContributions"]
     repos, after, total_repos = [], None, 0
     for _ in range(10):
-        r = gql(token, Q_REPOS, {"login": login, "after": after})["user"]["repositories"]
-        repos += r["nodes"]; total_repos = r["totalCount"]
+        try:
+            r = gql(token, Q_REPOS, {"login": login, "after": after})["user"]["repositories"]
+        except Exception as e:
+            print(f"::warning title=Telemetria::falha ao listar repositórios, seguindo com o que já veio: {e}")
+            break
+        if not r:
+            break
+        repos += [n for n in r["nodes"] if n]; total_repos = r["totalCount"]
         if not r["pageInfo"]["hasNextPage"]:
             break
         after = r["pageInfo"]["endCursor"]
@@ -146,8 +155,15 @@ def main():
     if "--demo" in sys.argv:
         data = demo()
     else:
-        token = os.environ.get("TELEMETRY_TOKEN") or os.environ["GITHUB_TOKEN"]
-        data = fetch(os.environ.get("LOGIN") or os.environ["GITHUB_REPOSITORY_OWNER"], token)
+        pat = os.environ.get("TELEMETRY_TOKEN")
+        print("token:", "TELEMETRY_TOKEN (pessoal)" if pat else "GITHUB_TOKEN (padrão, só dados públicos)")
+        if not pat:
+            print("::warning title=Telemetria::TELEMETRY_TOKEN não configurado; contribuições de organizações privadas não entram")
+        try:
+            data = fetch(os.environ.get("LOGIN") or os.environ["GITHUB_REPOSITORY_OWNER"], pat or os.environ["GITHUB_TOKEN"])
+        except Exception as e:
+            print(f"::error title=Telemetria::{str(e)[:900]}")
+            raise
     for lang, name in (("pt", "telemetry.svg"), ("en", "telemetry-en.svg"), ("es", "telemetry-es.svg")):
         open(f"dist/{name}", "w", encoding="utf-8").write(render(data, lang))
     print(json.dumps({k: v for k, v in data.items() if k != "last30"}, ensure_ascii=False))
