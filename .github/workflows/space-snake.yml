@@ -1,4 +1,4 @@
-name: space-snake
+name: mission-control
 
 on:
   schedule:
@@ -14,13 +14,26 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk@v3
+      - uses: actions/checkout@v4
+
+      # Telemetria própria: commits, PRs, issues, reviews, repos, estrelas, 30 dias e linguagens
+      - name: Telemetria da nave
+        continue-on-error: true
+        run: python3 scripts/telemetry.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # opcional: PAT clássico (read:user, repo) para contar contribuições privadas
+          TELEMETRY_TOKEN: ${{ secrets.TELEMETRY_TOKEN }}
+
+      - name: Campo de asteroides
+        uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/space-snake.svg?palette=github-dark&color_snake=#ffb547&color_dots=#0b1020,#1b1446,#3b2a9e,#7c5cff,#38e1ff&color_background=#05070f
 
-      - uses: crazy-max/ghaction-github-pages@v4
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist

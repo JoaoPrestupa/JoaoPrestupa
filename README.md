@@ -5,11 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="João Pedro — Backend Engineer · Java/Spring · Python · Data Engineering"/>
+  <img src="./assets/header.svg" width="100%" alt="João Pedro Prestupa — Backend Engineer · Java/Spring · Python · Data Engineering"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/joao-pedro-prestupa/"><img src="https://img.shields.io/badge/LinkedIn-canal_de_comunicação-38e1ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05070f"/></a>
+  <a href="https://www.linkedin.com/in/joao-pedro-prestupa/"><img src="./assets/linkedin.svg" width="460" alt="LinkedIn — João Pedro Prestupa"/></a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=JoaoPrestupa&label=SINAIS%20RECEBIDOS&color=7c5cff&style=for-the-badge"/>
   <img src="https://img.shields.io/badge/rota-data_engineering-ffd43b?style=for-the-badge&logo=python&logoColor=white&labelColor=05070f"/>
 </p>
@@ -41,14 +44,10 @@
 ## 📡 Telemetria ao vivo
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JoaoPrestupa&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=05070f&title_color=38e1ff&icon_color=7c5cff&text_color=e6edf3&locale=pt&custom_title=Telemetria%20da%20nave"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoPrestupa&layout=compact&langs_count=8&hide_border=true&bg_color=05070f&title_color=38e1ff&text_color=e6edf3&locale=pt&custom_title=Combust%C3%ADvel%20por%20linguagem"/>
+  <img width="100%" src="https://raw.githubusercontent.com/JoaoPrestupa/JoaoPrestupa/output/telemetry.svg" alt="Telemetria: commits, pull requests, issues, code reviews, repositórios, estrelas, últimos 30 dias e linguagens"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=JoaoPrestupa&locale=pt&hide_border=true&background=05070f&ring=7c5cff&fire=ffb547&currStreakLabel=38e1ff&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=7d8aa3&stroke=1b2335"/>
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JoaoPrestupa&bg_color=05070f&color=e6edf3&line=38e1ff&point=7c5cff&area=true&area_color=7c5cff&hide_border=true&custom_title=Trajet%C3%B3ria%20de%20commits%20(31%20dias)"/>
 </p>
 
 ## ☄️ Campo de asteroides (contribuições)

@@ -6,7 +6,7 @@ LINKEDIN = "https://www.linkedin.com/in/joao-pedro-prestupa/"
 L = {
     "pt": dict(
         file="README.md", assets="./assets",
-        alt_header="João Pedro — Backend Engineer · Java/Spring · Python · Data Engineering",
+        alt_header="João Pedro Prestupa — Backend Engineer · Java/Spring · Python · Data Engineering",
         linkedin="canal_de_comunicação", visits="SINAIS%20RECEBIDOS", route="rota", route_val="data_engineering",
         boot="""> ./boot --perfil joao-pedro
 [ OK ] carregando núcleo ............ Java · Spring Boot
@@ -25,11 +25,11 @@ L = {
         alt_mod="APIs e backend, dados e IA, integrações, CI/CD e cloud, interfaces, gestão e metodologias ágeis",
         alt_snake="contribuições sendo devoradas",
         footer="// fim da transmissão · <code>ping</code> no LinkedIn para abrir um canal 🛰️",
-        locale="pt",
+        locale="pt", tel_file="telemetry.svg", alt_tel="Telemetria: commits, pull requests, issues, code reviews, repositórios, estrelas, últimos 30 dias e linguagens",
     ),
     "en": dict(
         file="README.en.md", assets="./assets/en",
-        alt_header="João Pedro — Backend Engineer · Java/Spring · Python · Data Engineering",
+        alt_header="João Pedro Prestupa — Backend Engineer · Java/Spring · Python · Data Engineering",
         linkedin="open_a_channel", visits="SIGNALS%20RECEIVED", route="route", route_val="data_engineering",
         boot="""> ./boot --profile joao-pedro
 [ OK ] loading core ................. Java · Spring Boot
@@ -48,11 +48,11 @@ L = {
         alt_mod="APIs and backend, data and AI, integrations, CI/CD and cloud, frontend, management and agile",
         alt_snake="contributions being eaten",
         footer="// end of transmission · <code>ping</code> me on LinkedIn to open a channel 🛰️",
-        locale="en",
+        locale="en", tel_file="telemetry-en.svg", alt_tel="Telemetry: commits, pull requests, issues, code reviews, repositories, stars, last 30 days and languages",
     ),
     "es": dict(
         file="README.es.md", assets="./assets/es",
-        alt_header="João Pedro — Backend Engineer · Java/Spring · Python · Data Engineering",
+        alt_header="João Pedro Prestupa — Backend Engineer · Java/Spring · Python · Data Engineering",
         linkedin="abrir_un_canal", visits="SE%C3%91ALES%20RECIBIDAS", route="ruta", route_val="data_engineering",
         boot="""> ./boot --perfil joao-pedro
 [ OK ] cargando núcleo .............. Java · Spring Boot
@@ -71,7 +71,7 @@ L = {
         alt_mod="APIs y backend, datos e IA, integraciones, CI/CD y cloud, interfaces, gestión y metodologías ágiles",
         alt_snake="contribuciones siendo devoradas",
         footer="// fin de la transmisión · <code>ping</code> en LinkedIn para abrir un canal 🛰️",
-        locale="es",
+        locale="es", tel_file="telemetry-es.svg", alt_tel="Telemetría: commits, pull requests, issues, code reviews, repositorios, estrellas, últimos 30 días e lenguajes",
     ),
 }
 
@@ -100,7 +100,10 @@ def render(code):
 </p>
 
 <p align="center">
-  <a href="{LINKEDIN}"><img src="https://img.shields.io/badge/LinkedIn-{t['linkedin']}-38e1ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05070f"/></a>
+  <a href="{LINKEDIN}"><img src="{a}/linkedin.svg" width="460" alt="LinkedIn — João Pedro Prestupa"/></a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username={USER}&label={t['visits']}&color=7c5cff&style=for-the-badge"/>
   <img src="https://img.shields.io/badge/{t['route']}-{t['route_val']}-ffd43b?style=for-the-badge&logo=python&logoColor=white&labelColor=05070f"/>
 </p>
@@ -124,14 +127,10 @@ def render(code):
 ## {t['h_tel']}
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username={USER}&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=05070f&title_color=38e1ff&icon_color=7c5cff&text_color=e6edf3&locale={t['locale']}&custom_title={t['t_stats']}"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username={USER}&layout=compact&langs_count=8&hide_border=true&bg_color=05070f&title_color=38e1ff&text_color=e6edf3&locale={t['locale']}&custom_title={t['t_langs']}"/>
+  <img width="100%" src="https://raw.githubusercontent.com/{USER}/{USER}/output/{t['tel_file']}" alt="{t['alt_tel']}"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user={USER}&locale={t['locale']}&hide_border=true&background=05070f&ring=7c5cff&fire=ffb547&currStreakLabel=38e1ff&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=7d8aa3&stroke=1b2335"/>
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username={USER}&bg_color=05070f&color=e6edf3&line=38e1ff&point=7c5cff&area=true&area_color=7c5cff&hide_border=true&custom_title={t['t_graph']}"/>
 </p>
 
 ## {t['h_snake']}

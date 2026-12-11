@@ -22,7 +22,7 @@ STYLE = f"""<style>
 @keyframes scan{{0%,100%{{opacity:.15}}50%{{opacity:.6}}}}
 .blink{{animation:bl 1.1s steps(1) infinite}}
 @keyframes bl{{50%{{opacity:0}}}}
-.type{{clip-path:inset(0 100% 0 0);animation:ty 2.4s steps(40) .4s forwards}}
+.type{{clip-path:inset(0 100% 0 0);animation:ty 2.4s steps(30) .4s forwards}}
 .type2{{clip-path:inset(0 100% 0 0);animation:ty 2.4s steps(48) 2.6s forwards}}
 @keyframes ty{{to{{clip-path:inset(0 0 0 0)}}}}
 .pulse{{animation:pu 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}}
@@ -59,7 +59,7 @@ header = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" vi
 <line x1="40" x2="700" y1="0" y2="0" stroke="{CY}" stroke-opacity=".4" class="scan"><animate attributeName="y1" values="40;340;40" dur="8s" repeatCount="indefinite"/><animate attributeName="y2" values="40;340;40" dur="8s" repeatCount="indefinite"/></line>
 <g {F}>
 <text x="70" y="88" fill="{CY}" font-size="14" letter-spacing="3">// TRANSMISSÃO RECEBIDA · SETOR BR · SINAL ESTÁVEL</text>
-<g class="type"><text x="70" y="160" fill="{TX}" font-size="54" font-weight="700">João Pedro</text></g>
+<g class="type"><text x="70" y="160" fill="{TX}" font-size="50" font-weight="700">João Pedro Prestupa</text></g>
 <g class="type2"><text x="70" y="206" fill="{DIM}" font-size="22">Backend Engineer · <tspan fill="{AM}">Java/Spring</tspan> · <tspan fill="#ffd43b">Python</tspan> · <tspan fill="{CY}">Data Engineering</tspan></text></g>
 <text x="70" y="250" fill="{TX}" font-size="15" opacity=".8">&gt; transformando dados brutos em rotas navegáveis<tspan class="blink" fill="{CY}"> █</tspan></text>
 <g transform="translate(70 290)" font-size="12" fill="{DIM}" letter-spacing="1.5">
@@ -199,6 +199,37 @@ miss = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" view
 <text x="40" y="50" fill="{CY}" font-size="14" letter-spacing="3" {F}>// MÓDULOS DA NAVE · O QUE EU ENTREGO</text>
 {''.join(cards)}</g></svg>"""
 open("assets/modules.svg", "w", encoding="utf-8").write(miss)
+# ---------- LINKEDIN CTA ----------
+W, H = 560, 96
+cta = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+<style>
+.ring{{animation:rg 2.6s ease-out infinite;transform-box:fill-box;transform-origin:center}}
+@keyframes rg{{0%{{transform:scale(.7);opacity:.8}}100%{{transform:scale(1.9);opacity:0}}}}
+.glow{{animation:gl 3s ease-in-out infinite}}
+@keyframes gl{{0%,100%{{opacity:.35}}50%{{opacity:.9}}}}
+.arrow{{animation:ar 1.4s ease-in-out infinite}}
+@keyframes ar{{0%,100%{{transform:translateX(0)}}50%{{transform:translateX(6px)}}}}
+@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}
+</style>
+<defs><linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="{CY}"/><stop offset="1" stop-color="{VI}"/></linearGradient>
+<linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="pill"><rect x="6" y="6" width="{W-12}" height="{H-12}" rx="{(H-12)/2}"/></clipPath></defs>
+<rect x="3" y="3" width="{W-6}" height="{H-6}" rx="{(H-6)/2}" fill="none" stroke="url(#bd)" stroke-width="6" class="glow" opacity=".5"/>
+<rect x="6" y="6" width="{W-12}" height="{H-12}" rx="{(H-12)/2}" fill="#0a66c2"/>
+<rect x="6" y="6" width="{W-12}" height="{H-12}" rx="{(H-12)/2}" fill="none" stroke="url(#bd)" stroke-width="2"/>
+<g clip-path="url(#pill)"><rect x="-200" y="0" width="160" height="{H}" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" from="-200" to="{W+100}" dur="3.2s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(54 48)">
+<circle r="24" fill="none" stroke="#fff" stroke-width="2" class="ring"/><circle r="24" fill="none" stroke="#fff" stroke-width="2" class="ring" style="animation-delay:1.3s"/>
+<rect x="-20" y="-20" width="40" height="40" rx="8" fill="#fff"/>
+<text y="11" text-anchor="middle" fill="#0a66c2" font-size="28" font-weight="700" font-family="Arial,Helvetica,sans-serif">in</text></g>
+<g {F}>
+<text x="98" y="44" fill="#fff" font-size="20" font-weight="700" letter-spacing="1">ABRIR CANAL NO LINKEDIN</text>
+<text x="98" y="68" fill="#d6e9ff" font-size="12">linkedin.com/in/joao-pedro-prestupa</text>
+</g>
+<g class="arrow"><path d="M{W-62} 48 H{W-38} M{W-48} 38 L{W-38} 48 L{W-48} 58" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>"""
+open("assets/linkedin.svg", "w", encoding="utf-8").write(cta)
+
 import i18n
 i18n.run()
 print("ok")

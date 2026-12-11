@@ -34,6 +34,8 @@ T = [
     (">e Processos<", ">Management<", ">y Procesos<"),
     (">próximo módulo<", ">next module<", ">próximo módulo<"),
     ("carregando…", "loading…", "cargando…"),
+    # linkedin
+    (">ABRIR CANAL NO LINKEDIN<", ">OPEN A CHANNEL ON LINKEDIN<", ">ABRIR CANAL EN LINKEDIN<"),
     # modules
     ("// MÓDULOS DA NAVE · O QUE EU ENTREGO", "// SHIP MODULES · WHAT I DELIVER", "// MÓDULOS DE LA NAVE · LO QUE ENTREGO"),
     (">MÓDULO ", ">MODULE ", ">MÓDULO "),
@@ -51,7 +53,7 @@ T = [
     ("Requisitos bem levantados, entregas em ciclos curtos e time alinhado", "Clear requirements, short delivery cycles and an aligned team", "Requisitos bien definidos, entregas en ciclos cortos y equipo alineado"),
     ("Scrum · Kanban · Jira · Requisitos", "Scrum · Kanban · Jira · Requirements", "Scrum · Kanban · Jira · Requisitos"),
 ]
-FILES = ["header.svg", "stack-system.svg", "flight-log.svg", "modules.svg"]
+FILES = ["header.svg", "stack-system.svg", "flight-log.svg", "modules.svg", "linkedin.svg"]
 
 
 def run():
