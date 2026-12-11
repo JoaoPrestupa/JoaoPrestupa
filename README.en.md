@@ -38,15 +38,6 @@
 
 <p align="center"><img src="./assets/en/modules.svg" width="100%" alt="APIs and backend, data and AI, integrations, CI/CD and cloud, frontend, management and agile"/></p>
 
-## 📡 Live telemetry
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/JoaoPrestupa/JoaoPrestupa/output/telemetry-en.svg?v=3" alt="Telemetry: commits, pull requests, issues, code reviews, repositories, 12-month contributions, last 30 days and languages"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=JoaoPrestupa&v=3&locale=en&hide_border=true&background=05070f&ring=7c5cff&fire=ffb547&currStreakLabel=38e1ff&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=7d8aa3&stroke=1b2335"/>
-</p>
-
 ## ☄️ Asteroid field (contributions)
 
 <p align="center">
