@@ -41,7 +41,10 @@
 ## 📡 Telemetría en vivo
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=JoaoPrestupa&locale=es&hide_border=true&background=05070f&ring=7c5cff&fire=ffb547&currStreakLabel=38e1ff&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=7d8aa3&stroke=1b2335"/>
+  <img width="100%" src="https://raw.githubusercontent.com/JoaoPrestupa/JoaoPrestupa/output/telemetry-es.svg?v=3" alt="Telemetría: commits, pull requests, issues, code reviews, repositorios, contribuciones en 12 meses, últimos 30 días e lenguajes"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=JoaoPrestupa&v=3&locale=es&hide_border=true&background=05070f&ring=7c5cff&fire=ffb547&currStreakLabel=38e1ff&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=7d8aa3&stroke=1b2335"/>
 </p>
 
 ## ☄️ Campo de asteroides (contribuciones)

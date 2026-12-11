@@ -14,6 +14,17 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
+      # Telemetria: commits, PRs, issues, reviews, repos (inclui organizações), 12 meses, 30 dias e linguagens
+      - name: Telemetria da nave
+        continue-on-error: true
+        run: python3 scripts/telemetry.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # PAT clássico com escopos repo + read:user (Settings > Secrets > Actions > TELEMETRY_TOKEN)
+          TELEMETRY_TOKEN: ${{ secrets.TELEMETRY_TOKEN }}
+
       - name: Campo de asteroides
         uses: Platane/snk@v3
         with:
