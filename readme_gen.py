@@ -100,10 +100,7 @@ def render(code):
 </p>
 
 <p align="center">
-  <a href="{LINKEDIN}"><img src="{a}/linkedin.svg" width="460" alt="LinkedIn — João Pedro Prestupa"/></a>
-</p>
-
-<p align="center">
+  <a href="{LINKEDIN}"><img src="https://img.shields.io/badge/LinkedIn-{t['linkedin']}-38e1ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05070f" alt="LinkedIn"/></a>
   <img src="https://komarev.com/ghpvc/?username={USER}&label={t['visits']}&color=7c5cff&style=for-the-badge"/>
   <img src="https://img.shields.io/badge/{t['route']}-{t['route_val']}-ffd43b?style=for-the-badge&logo=python&logoColor=white&labelColor=05070f"/>
 </p>
@@ -127,7 +124,7 @@ def render(code):
 ## {t['h_tel']}
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/{USER}/{USER}/output/{t['tel_file']}" alt="{t['alt_tel']}"/>
+  <img width="100%" src="https://raw.githubusercontent.com/{USER}/{USER}/output/{t['tel_file']}?v=2" alt="{t['alt_tel']}"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user={USER}&locale={t['locale']}&hide_border=true&background=05070f&ring=7c5cff&fire=ffb547&currStreakLabel=38e1ff&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=7d8aa3&stroke=1b2335"/>
@@ -136,7 +133,7 @@ def render(code):
 ## {t['h_snake']}
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/{USER}/{USER}/output/space-snake.svg" alt="{t['alt_snake']}"/>
+  <img width="100%" src="https://raw.githubusercontent.com/{USER}/{USER}/output/space-snake.svg?v=2" alt="{t['alt_snake']}"/>
 </p>
 
 ---

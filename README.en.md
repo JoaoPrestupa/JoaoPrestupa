@@ -9,10 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/joao-pedro-prestupa/"><img src="./assets/en/linkedin.svg" width="460" alt="LinkedIn — João Pedro Prestupa"/></a>
-</p>
-
-<p align="center">
+  <a href="https://www.linkedin.com/in/joao-pedro-prestupa/"><img src="https://img.shields.io/badge/LinkedIn-open_a_channel-38e1ff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05070f" alt="LinkedIn"/></a>
   <img src="https://komarev.com/ghpvc/?username=JoaoPrestupa&label=SIGNALS%20RECEIVED&color=7c5cff&style=for-the-badge"/>
   <img src="https://img.shields.io/badge/route-data_engineering-ffd43b?style=for-the-badge&logo=python&logoColor=white&labelColor=05070f"/>
 </p>
@@ -44,7 +41,7 @@
 ## 📡 Live telemetry
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/JoaoPrestupa/JoaoPrestupa/output/telemetry-en.svg" alt="Telemetry: commits, pull requests, issues, code reviews, repositories, stars, last 30 days and languages"/>
+  <img width="100%" src="https://raw.githubusercontent.com/JoaoPrestupa/JoaoPrestupa/output/telemetry-en.svg?v=2" alt="Telemetry: commits, pull requests, issues, code reviews, repositories, stars, last 30 days and languages"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=JoaoPrestupa&locale=en&hide_border=true&background=05070f&ring=7c5cff&fire=ffb547&currStreakLabel=38e1ff&sideLabels=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&dates=7d8aa3&stroke=1b2335"/>
@@ -53,7 +50,7 @@
 ## ☄️ Asteroid field (contributions)
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/JoaoPrestupa/JoaoPrestupa/output/space-snake.svg" alt="contributions being eaten"/>
+  <img width="100%" src="https://raw.githubusercontent.com/JoaoPrestupa/JoaoPrestupa/output/space-snake.svg?v=2" alt="contributions being eaten"/>
 </p>
 
 ---

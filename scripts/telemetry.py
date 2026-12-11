@@ -106,7 +106,7 @@ def render(d, lang):
     spark = f'''<text x="{sx}" y="{sy-14}" fill="{DIM}" font-size="11" letter-spacing="2" {F}>{escape(t["spark"])}</text>
 <g stroke="{DIM}" stroke-opacity=".12">{''.join(f'<line x1="{sx}" x2="{sx+sw}" y1="{sy+k*sh/3:.0f}" y2="{sy+k*sh/3:.0f}"/>' for k in range(4))}</g>
 <path d="{area}" fill="url(#ar)"/>
-<polyline points="{line}" fill="none" stroke="{CY}" stroke-width="2" stroke-linejoin="round" stroke-dasharray="2000" stroke-dashoffset="2000"><animate attributeName="stroke-dashoffset" to="0" dur="2.4s" fill="freeze"/></polyline>
+<polyline points="{line}" fill="none" stroke="{CY}" stroke-width="2" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" dur="2.4s" fill="freeze"/></polyline>
 <circle cx="{pts[peak][0]:.1f}" cy="{pts[peak][1]:.1f}" r="4" fill="{AM}"/><circle cx="{pts[peak][0]:.1f}" cy="{pts[peak][1]:.1f}" r="4" fill="none" stroke="{AM}" class="pu"/>
 <text x="{pts[peak][0]:.1f}" y="{pts[peak][1]-12:.1f}" text-anchor="middle" fill="{AM}" font-size="11" {F}>{vals[peak]}</text>
 <circle r="3.5" fill="{TX}"><animateMotion dur="6s" repeatCount="indefinite" path="M{line.replace(' ', ' L')}"/></circle>'''
